@@ -1,0 +1,10 @@
+.book-img{
+    width: 100px;
+    height: 100px;
+    border-radius: 5px;
+   
+}
+.book-container{
+ display: flex;
+ gap: 5px;
+}

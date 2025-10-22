@@ -1,0 +1,13 @@
+ .player-card{
+    width: 300px;
+   border-radius: 20px 20px 0 0;
+     
+ }
+ .player-container{
+       border: 2px solid turquoise;
+       border-radius: 20px;
+      
+ }
+ .player-details{
+    padding: 20px;
+ }
